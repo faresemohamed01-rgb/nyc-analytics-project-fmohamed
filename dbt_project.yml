@@ -24,11 +24,11 @@ models:
    project_work:
      staging:
        +materialized: table
-       +schema: cis9430_project_staging
+       +schema: cis9440_project_staging
 
      marts:
        +materialized: table
-       +schema: cis9430_project_warehouse_marts
+       +schema: cis9440_project_warehouse_marts
       
        conformed:
          +materialized: table
