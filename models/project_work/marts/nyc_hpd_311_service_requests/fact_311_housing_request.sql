@@ -76,3 +76,4 @@ LEFT JOIN {{ ref('dim_status') }} AS request_status
     ON r.status = request_status.status
 
     
+    

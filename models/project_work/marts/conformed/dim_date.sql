@@ -114,3 +114,4 @@ SELECT * FROM date_dimension
 UNION ALL
 
 SELECT * FROM null_placeholder
+

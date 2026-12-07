@@ -24,3 +24,4 @@ SELECT
     zip,
     housenumber
 FROM distinct_buildings
+
